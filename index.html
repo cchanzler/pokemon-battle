@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Battle Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Pokemon Battle Simulator</h1>
+        <p>Choose two Pokemon to battle!</p>
+
+        <form id="battle-form">
+            <input id="pokemon-one" type="text" placeholder="First Pokemon">
+            <input id="pokemon-two" type="text" placeholder="Second Pokemon">
+            <button type="submit">Battle</button>
+        </form>
+
+        <p id="message"></p>
+
+        <section>
+            <h2 id="battle-count">0 battles</h2>
+            <button id="clear-all" type="button">Clear All</button>
+        </section>
+
+        <div id="battle-log"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
